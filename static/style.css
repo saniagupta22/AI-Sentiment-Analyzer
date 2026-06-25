@@ -1,0 +1,50 @@
+body {
+
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+
+    width: 500px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center ;
+}
+
+h1 {
+
+    color: #333;
+    
+}
+
+textarea {
+
+    width: 90%;
+    height: 120px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+
+    background: #0056b3;
+}
+
+h2 {
+
+    color: green;
+}

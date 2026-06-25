@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>AI Sentiment Analyzer</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+
+    <body>
+        <div class="container">
+
+        <h1>AI Based Sentiment Analyzer</h1>
+
+        <form action="/analyze" method="post">
+            <textarea name="review" 
+            placeholder="Enter your review ..."
+            required></textarea>
+
+            <br>
+
+            <button type="submit">
+                Analyze
+            </button>
+
+        </form>
+
+        {% if result %}
+            <h2>
+
+        Result: {{ result }}
+            </h2>
+
+            <h3>
+            Confidence Score: {{ score }} %
+            </h3>
+        {% endif %}
+
+        </div>
+        </body>
+        </html>
+            
